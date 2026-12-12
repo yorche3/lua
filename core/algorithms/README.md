@@ -13,6 +13,7 @@ Los módulos de esta fase trabajan sobre tablas Lua, que **son mutables**, **se 
 | [`naive_sort/`](naive_sort/) | [05_Naive_Sort](https://yorche3.github.io/programming_languages/core/algorithms/05_Naive_Sort/) | `busted` + LuaRocks | 3 | ✅ |
 | [`data_structures_basics/`](data_structures_basics/) | [06_Data_Structures_Basics](https://yorche3.github.io/programming_languages/core/algorithms/06_Data_Structures_Basics/) | `busted` + LuaRocks | 4 | ✅ |
 | [`data_structures_advanced/`](data_structures_advanced/) | [07_Data_Structures_Advanced](https://yorche3.github.io/programming_languages/core/algorithms/07_Data_Structures_Advanced/) | `busted` + LuaRocks | 23 | ✅ |
+| [`efficient_sort/`](efficient_sort/) | [08_Efficient_Sort](https://yorche3.github.io/programming_languages/core/algorithms/08_Efficient_Sort/) | `busted` + LuaRocks | 71 | ✅ |
 
 ---
 
@@ -37,13 +38,22 @@ algorithms/
     ├── test/
     │   └── data_structures_basics_tests.lua  # 4 tests
     └── README.md
-└── data_structures_advanced/            # 07_Data_Structures_Advanced
-    ├── data_structures_advanced-1.0.0-1.rockspec
+├── data_structures_advanced/            # 07_Data_Structures_Advanced
+│   ├── data_structures_advanced-1.0.0-1.rockspec
+│   ├── .busted
+│   ├── src/
+│   │   └── data_structures_advanced/    # init.lua, tree_node.lua, binary_tree.lua, graph.lua
+│   ├── test/
+│   │   └── data_structures_advanced_tests.lua  # 23 tests
+│   └── README.md
+└── efficient_sort/                      # 08_Efficient_Sort
+    ├── efficient_sort-dev-1.rockspec
     ├── .busted
+    ├── .gitignore
     ├── src/
-    │   └── data_structures_advanced/    # init.lua, tree_node.lua, binary_tree.lua, graph.lua
+    │   └── efficient_sort.lua
     ├── test/
-    │   └── data_structures_advanced_tests.lua  # 23 tests
+    │   └── efficient_sort_tests.lua     # 71 tests
     └── README.md
 ```
 
@@ -88,6 +98,10 @@ busted
 
 # Data Structures Advanced Tests
 cd data_structures_advanced
+busted
+
+# Efficient Sort Tests
+cd efficient_sort
 busted
 ```
 

@@ -1,3 +1,5 @@
+rockspec_format = "3.0"
+
 package = "efficient_sort"
 version = "dev-1"
 source = {
@@ -8,15 +10,14 @@ description = {
    license = "*** please specify a license ***"
 }
 dependencies = {
-   queries = {}
+   "lua >= 5.3",
 }
 build_dependencies = {
-   queries = {}
 }
 build = {
    type = "builtin",
    modules = {}
 }
 test_dependencies = {
-   queries = {}
+   "busted",
 }
